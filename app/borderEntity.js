@@ -87,7 +87,7 @@ export class BorderEntity extends AbstractEntity {
     // `devModeName` is a string or nothing: `undefined !== false` is true, so
     // the type is checked rather than the value (impossiblemission)
     if (typeof this.app.devModeName === 'string') {
-      this.fpsEntity = new TextEntity(this, this.app.fonts.fonts5x5, 0, 0, 80, 7,
+      this.fpsEntity = new TextEntity(this, this.app.fonts.fonts5x5, 0, 0, 110, 7,
                                       '', ZXColor.brightGreen, false, {margin: 1});
       this.addEntity(this.fpsEntity);
     }
@@ -115,8 +115,8 @@ export class BorderEntity extends AbstractEntity {
 
   /**
    * What the dev-mode indicator says, in the one shape every game has
-   * (R-045): `drawn/messages/ticks FPS`.
-   * @param {string} text - For instance `60/50/50 FPS`.
+   * (R-045): `loops/ticks/message draws/loop draws FPS`.
+   * @param {string} text - For instance `60/50/50/10 FPS`.
    */
   setFps(text) {
     // setText knows when nothing changed and keeps the cache
